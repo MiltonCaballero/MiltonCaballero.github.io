@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Milton Caballero — Optimization under uncertainty</title>
+<title>Milton Caballero — Data science and decisions under uncertainty</title>
 <meta name="author" content="Milton Caballero">
-<meta name="description" content="Milton Caballero is a Ph.D. candidate in Data Science and Analytics at the University of Oklahoma, working on optimization under uncertainty for resilient transportation, logistics and infrastructure networks.">
+<meta name="description" content="Milton Caballero is a Ph.D. candidate in Data Science and Analytics at the University of Oklahoma. He builds large-scale optimization, statistical and machine learning models for decisions that must be made before the outcome is known — in logistics, supply chains, infrastructure and beyond.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Milton Caballero — Optimization under uncertainty">
-<meta property="og:description" content="Ph.D. candidate at the University of Oklahoma. Stochastic and distributionally robust optimization for resilient interdependent networks.">
+<meta property="og:title" content="Milton Caballero — Data science and decisions under uncertainty">
+<meta property="og:description" content="Ph.D. candidate at the University of Oklahoma. Large-scale optimization, statistics and machine learning for planning under uncertainty.">
 <meta property="og:url" content="https://miltoncaballero.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -302,11 +302,12 @@
 
     <section class="hero" id="top">
       <div>
-        <h1>Networks that hold up when things go wrong.
-          <span class="sub">Advanced optimization techniques for community resilience, fairness and network infrastructure.</span>
+        <h1>Decisions that hold up when things go wrong.
+          <span class="sub">Large-scale optimization, statistics and machine learning for planning under uncertainty.</span>
         </h1>
-        <p class="lede">I am a Ph.D. candidate in Data Science and Analytics at the University of Oklahoma, advised by Dr. Andrés D. González in the Netsys Research Lab.</p>
-        <p>My work asks how transportation, logistics and interdependent infrastructure systems should be planned when demand is uncertain and disruptions spread — and how to make those decisions both efficient and fair.</p>
+        <p class="lede">I am a Ph.D. candidate in Data Science and Analytics at the University of Oklahoma, working with Dr. Andrés D. González in the Netsys Research Lab and Dr. Juan S. Borrero.</p>
+        <p>I build models for choices that have to be committed before the outcome can be observed — when demand is a distribution rather than a number, when one failure spreads to places that looked unconnected to it, and when the problem is far too large to solve directly.</p>
+        <p>My research applies this to freight, logistics and infrastructure. The methods are not specific to those: they apply wherever a plan has to survive conditions it was not built for.</p>
         <div class="hero-actions">
           <a class="btn btn-solid" href="Milton Caballero Resume Updated.pdf">Download CV</a>
           <a class="btn" href="#publications">Read the papers</a>
@@ -370,6 +371,7 @@
           <p>Graph-theoretic formulations for targeted arc additions, and the question of when equitable service allocation should take priority under scarcity.</p>
         </article>
       </div>
+      <p style="margin-top:2.4rem;color:#42585F;font-size:.95rem">Underneath all three sit the same tools: two-stage and multi-stage stochastic programming, distributionally robust optimization with data-driven ambiguity sets, mixed-integer and second-order cone programming, cutting-plane and decomposition methods, and network and graph models — applied to supply chains, pricing, capacity planning, scheduling and resource allocation as readily as to infrastructure.</p>
     </section>
 
     <section id="publications">
@@ -409,9 +411,9 @@
         </article>
 
         <article class="pub">
-          <div class="idx">4</div>
+          <div class="idx">5</div>
           <div>
-            <h3>Street-Turn-Enabled Synchromodal Planning: The Environmental Value of Coordination at the Drayage--Trucking Interface</h3>
+            <h3>Street-Turn-Enabled Synchromodal Planning: The Environmental Value of Coordination at the Drayage–Trucking Interface</h3>
             <p class="meta">Caballero, M., González, A. D. (2026) · <span class="venue">Target: Sustainability Analytics and Modeling</span> special issue <span class="tag">In preparation</span></p>
           </div>
         </article>
@@ -421,6 +423,8 @@
       <div class="talks">
         <h3>Conference presentations</h3>
         <ul>
+          <li>Resilient Infrastructure and Communities
+            <span>INFORMS Annual Meeting · San Francisco, California · 2026</span></li>
           <li>Vehicle Routing Problems in Pickup and Delivery Services
             <span>IISE Annual Conference &amp; Expo · Arlington, Texas · 2026</span></li>
           <li>Optimization under Uncertainty in Transportation, Logistics and Supply Chains
@@ -437,8 +441,10 @@
           <h3>Graduate Research Assistant</h3>
           <p class="where"><b>Netsys Research Lab, University of Oklahoma</b> · Jun 2024 – present</p>
           <ul>
-            <li>Lead author on four manuscripts on stochastic and distributionally robust optimization for networks under demand and disruption uncertainty</li>
-            <li>Build and validate large-scale mathematical programs in Python and Gurobi, including bi-objective two-stage formulations and data-driven ambiguity sets</li>
+            <li>Lead author on five manuscripts on stochastic and distributionally robust optimization for networks under demand and disruption uncertainty</li>
+            <li>Build and validate large-scale mathematical programs in Python and Gurobi, including bi-objective two-stage formulations, mixed-integer second-order cone programs and data-driven ambiguity sets</li>
+            <li>Reformulated a two-stage distributionally robust model as a single mixed-integer program, cutting solve time on a published benchmark from roughly 20 minutes to under 2 seconds</li>
+            <li>Built the data pipeline behind a multi-hazard resilience study: joined roughly 28,000 structures across 1,564 census blocks from a shapefile and several inconsistent CSV sources against seventy years of national storm records</li>
             <li>Additional focus on supply chain networks, graph theory and fairness</li>
           </ul>
         </div>
@@ -455,10 +461,22 @@
 
         <div class="tl-item">
           <h3>Research Assistant, ABET accreditation</h3>
-          <p class="where"><b>Industrial University of Santander</b> · Sep 2022 – Dec 2023</p>
+          <p class="where"><b>Accreditation Board for Engineering and Technology (ABET)</b> · Bucaramanga, Colombia · Sep 2022 – Dec 2023</p>
           <ul>
-            <li>Diagnostic analysis of the Industrial Engineering accreditation process and the data needed to support it</li>
-            <li>Designed and built a Power BI tool for managing and visualizing accreditation data</li>
+            <li>Owned the project end to end: diagnosed the data requirements of the Industrial Engineering accreditation process, then processed, cleaned and consolidated the data into one pipeline</li>
+            <li>Designed the calculation logic and KPIs behind a Power BI dashboard used by faculty and external consultants</li>
+            <li>Coordinated data updates and server access with university IT; wrote the user and troubleshooting guides for future staff</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <h3>Founder and Owner</h3>
+          <p class="where"><b>Silver — tech e-commerce</b> · Bucaramanga, Colombia · Jan 2020 – Dec 2023</p>
+          <ul>
+            <li>Founded and ran a dropshipping business selling smartwatches, headphones and tech gadgets</li>
+            <li>Sourced directly from manufacturers on Alibaba: selected suppliers, negotiated terms and managed orders, customs and shipping timelines</li>
+            <li>Ran accounts, in-house photo and video for social channels, and after-sales warranties and returns</li>
+            <li>Reinvested early profits to grow the business past $2,000 (USD) in monthly profit</li>
           </ul>
         </div>
 
@@ -466,6 +484,8 @@
           <h3>Shipping and Delivery Support Agent</h3>
           <p class="where"><b>Amazon</b> · Bucaramanga, Colombia · Sep 2020 – Sep 2021</p>
           <ul>
+            <li>Ranked #1 on the team&rsquo;s driver-satisfaction leaderboard (drivers&rsquo; post-call surveys)</li>
+            <li>Supported delivery drivers in real time during their routes, resolving address, access and undeliverable-package exceptions</li>
             <li>Resolved logistics exceptions across the delivery network under high-volume service targets</li>
           </ul>
         </div>
@@ -488,7 +508,7 @@
           <h3>Ph.D., Data Science and Analytics</h3>
           <p class="where"><b>University of Oklahoma</b> · Jun 2024 – present · GPA 4.00</p>
           <ul>
-            <li>Advisor: Dr. Andrés D. González, Netsys Research Lab</li>
+            <li>Advisor: Dr. Andrés D. González, Netsys Research Lab · Co-advisor: Dr. Juan S. Borrero</li>
             <li>Coursework distinction in statistics, data analysis and optimization</li>
           </ul>
         </div>
@@ -498,15 +518,16 @@
         </div>
         <div class="tl-item">
           <h3>B.S., Industrial Engineering and Mathematics (double major)</h3>
-          <p class="where"><b>Industrial University of Santander, Colombia</b> · Sep 2016 – Dec 2022 · GPA 3.74</p>
+          <p class="where"><b>Industrial University of Santander, Colombia</b> · Sep 2016 – Dec 2023 · GPA 3.74</p>
           <ul>
+            <li>Industrial Engineering (Sep 2016 – Dec 2023); Mathematics (Sep 2019 – Dec 2023)</li>
             <li>Distinguished student for sustained performance across both majors</li>
             <li>Research seminars with the Finance and Management group and the OPALO optimization group</li>
           </ul>
         </div>
         <div class="tl-item">
-          <h3>Undergraduate exchange, Industrial Engineering and Finance</h3>
-          <p class="where"><b>University of Oklahoma</b> · Jan 2022 – Jul 2022 · GPA 4.00</p>
+          <h3>Undergraduate exchange, Finance, Economics and Marketing</h3>
+          <p class="where"><b>University of Oklahoma</b> · Jan 2022 – May 2022 · GPA 4.00</p>
         </div>
       </div>
     </section>
@@ -517,10 +538,12 @@
         <div>
           <h3 style="font-size:1.18rem;margin-bottom:1rem">Fellowships and awards</h3>
           <ul class="listing">
-            <li><b>Robberson Travel Grant</b><span>OU Graduate College — to present at IFORS 2026, Vienna</span></li>
             <li><b>Gallogly College of Engineering Graduate Fellowship</b><span>University of Oklahoma — outstanding academic record</span></li>
+            <li><b>Robberson Travel Grant</b><span>OU Graduate College — to present at INFORMS 2026, San Francisco</span></li>
+            <li><b>Robberson Travel Grant</b><span>OU Graduate College — to present at IFORS 2026, Vienna</span></li>
             <li><b>Gallogly Graduate Student Travel Award</b><span>To present at IISE 2026, Arlington, Texas</span></li>
             <li><b>Distinguished Student</b><span>Industrial University of Santander — double major performance</span></li>
+            <li><b>Perfect graduate GPA</b><span>4.00 / 4.00 across the M.S. and Ph.D. programs</span></li>
           </ul>
         </div>
         <div>
@@ -531,6 +554,8 @@
             <li><b>American Society of Engineering Education (ASEE)</b><span>Student member, 2026 – present</span></li>
             <li><b>Interdependent Networked Community Resilience Modeling Environment (INCORE)</b><span>2024 – present</span></li>
             <li><b>Colombian Student Association (COLSA), OU</b><span>Logistics officer, 2024 – present</span></li>
+            <li><b>OU Cousins International Exchange Program</b><span>Student member, 2024 – present</span></li>
+            <li><b>Study Center Association Leadership Team, UIS</b><span>Board member, 2022 – 2023</span></li>
             <li><b>United States Tennis Association (USTA) and OU Tennis Club</b><span>Competitive player, 2025 – present</span></li>
           </ul>
         </div>
@@ -541,21 +566,24 @@
       <h2 class="s-head">Technical toolkit</h2>
       <div class="duo">
         <dl>
-          <div><dt>Programming</dt><dd>Python (NumPy, SciPy, pandas, NetworkX, scikit-learn, Keras, Matplotlib, Seaborn), SQL, R, C/C++</dd></div>
-          <div><dt>Optimization</dt><dd>Gurobi, AMPL, CPLEX, GAMS</dd></div>
+          <div><dt>Methods</dt><dd>Two-stage and multi-stage stochastic programming, distributionally robust optimization, data-driven ambiguity sets, mixed-integer and second-order cone programming, bi-objective optimization, cutting-plane and decomposition methods, network flows, graph theory</dd></div>
+          <div><dt>Programming</dt><dd>Python (NumPy, SciPy, pandas, NetworkX, GeoPandas, scikit-learn, Keras, Matplotlib, Seaborn), SQL, C/C++, R, Git/GitHub</dd></div>
+          <div><dt>Optimization solvers</dt><dd>Gurobi, CPLEX, AMPL, GAMS</dd></div>
           <div><dt>Statistical and mathematical</dt><dd>MATLAB, SageMath, Minitab, advanced Excel</dd></div>
         </dl>
         <dl>
-          <div><dt>Design and GIS</dt><dd>ArcGIS, AutoCAD (2D/3D), SolidWorks</dd></div>
-          <div><dt>Tools and platforms</dt><dd>LaTeX, Power BI, Visio, MS Office, Google Workspace, AWS</dd></div>
-          <div><dt>Languages</dt><dd>English (fluent), Spanish (native), German and French (basic)</dd></div>
+          <div><dt>Cloud and BI</dt><dd>AWS (incl. CloudWatch), Power BI, advanced Microsoft Excel</dd></div>
+          <div><dt>Design and GIS</dt><dd>ArcGIS, GeoPandas, AutoCAD (2D/3D), SolidWorks</dd></div>
+          <div><dt>Tools and platforms</dt><dd>LaTeX, Visio, MS Office, Google Workspace</dd></div>
+          <div><dt>Languages</dt><dd>English and Spanish (fluent), German and French (basic)</dd></div>
         </dl>
       </div>
     </section>
 
     <section id="contact" class="contact">
       <h2 class="s-head">Contact</h2>
-      <p style="margin-bottom:1.4rem">I build optimization models for networks under uncertainty, and I'm looking for industry roles and internships where that matters — airlines, technology, logistics. I'm open to relocating, and always glad to hear from researchers exploring collaborations or students curious about the field.</p>
+      <p style="margin-bottom:1.4rem">I build models for decisions under uncertainty at scale, and I am looking for industry roles and internships where that matters — technology, logistics and transportation, finance, energy, and research labs. I am open to relocating, including internationally, and always glad to hear from researchers exploring collaborations or students curious about the field.</p>
+      <p style="margin-bottom:1.4rem">Available for internships now, and for full-time roles from December 2027.</p>
       <a class="big" href="mailto:miltons1525@gmail.com">miltons1525@gmail.com</a>
       <div class="row">
         <span><a href="https://www.linkedin.com/in/miltoncab">LinkedIn</a></span>
